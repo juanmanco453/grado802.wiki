@@ -1,3 +1,6 @@
+TECNOLOGIA 
+TERCER PERIODO 
+
 
 1-Definición: El formato DIN (Deutsches Institut für Normung) es un sistema de estandarización de dimensiones y formatos desarrollado en Alemania. Este sistema de normalización se utiliza ampliamente en Europa y otras partes del mundo.
 
@@ -236,3 +239,27 @@ Las escalas son fundamentales en el dibujo técnico porque aseguran que los plan
    - **Amperímetro:** Representado por un círculo con la letra "A".
 
 Estos son solo algunos ejemplos básicos. La simbología eléctrica puede variar ligeramente dependiendo de los estándares o normativas locales, pero en general, sigue patrones reconocibles que permiten una interpretación precisa y universal de los diagramas eléctricos.
+
+
+
+
+
+18 de julio 2024 
+
+*DEFINICION DE ENERGIA*
+
+la energia es la capacidad de una fuerza de generar una a accion a un trabajo. El termino proviene del vocabulo energeia que significaba "actividad", y se usa en diferentes areas del conocimoento como son la fisica y la quimica. Toda fuerza que realiza un trabajo sobre un objeto provocara un cambio de energia en él 
+
+*HISTORIA DE LA ENERGIA*
+
+Surgio de la idea de vis viva (fuerza viva) se define por el producto de la masa de un objeto y su velocidad por el cuadrado
+
+*COMO SURGE LA ENERGIA* 
+Existen 2 formas de obtener electrisidad de energia,apartir de fuentes de energia primaria renovables como el viento,radiacion solar,o las mareas del mar. O apartir de fuentes de energi primaria no renovables como el carbon,gas natural,el petroleo o la energia nuclear.
+
+*ENERGIA RENOVABLES* 
+Existen diferentes tipos de energia renovables. Partimos de la base que podemos obtener energia de muchas maneras, solo ay que transformala, en este caso en energia electrica 
+
+*ENERGIA EOLICA*
+Utilza la fuerza del viento para la generacion de la electricidad.
+Los molinos de viento se organizan en parques eolicos situados en lugares donde el viento es mucho mayor.....
