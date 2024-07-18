@@ -158,3 +158,81 @@ Estilo de la Letra: Generalmente se usa una fuente sans-serif para mayor clarida
 Orientación del Texto: Debe estar alineado con las líneas del dibujo o con los ejes principales del objeto.
 Espaciado y Márgenes: Adecuado espaciado entre líneas de texto y márgenes alrededor del texto para mejorar la legibilidad.
 La rotulación es una parte fundamental del dibujo técnico, ya que complementa la información gráfica con detalles esenciales, asegurando que el diseño sea interpretado y ejecutado correctamente.
+
+8-La acotación, en el contexto teatral o cinematográfico, se refiere a las instrucciones o indicaciones escritas que acompañan al texto principal (diálogos) y proporcionan detalles sobre la puesta en escena, la interpretación de los personajes, y otros aspectos técnicos o creativos. Aquí tienes ejemplos de cómo se utilizan las acotaciones en ambos medios:
+
+### Ejemplos en Teatro:
+
+1. **Descripción de escenario:**
+   - *Ejemplo:* "Un salón lujosamente amueblado. A la derecha, una chimenea encendida. A la izquierda, una ventana grande con cortinas rojas."
+
+2. **Movimientos de los personajes:**
+   - *Ejemplo:* "Ana entra corriendo por la puerta, con lágrimas en los ojos."
+   
+3. **Gestos y expresiones faciales:**
+   - *Ejemplo:* "Pedro mira a María con desdén."
+   
+4. **Acciones físicas:**
+   - *Ejemplo:* "Juan se sienta en el sofá y saca un papel arrugado del bolsillo."
+
+5. **Tonos de voz y emociones:**
+   - *Ejemplo:* "Carolina grita histéricamente."
+
+### Ejemplos en Cine:
+
+1. **Descripción del entorno:**
+   - *Ejemplo:* "Exterior. Una calle desierta bajo la lluvia torrencial."
+
+2. **Movimientos de cámara:**
+   - *Ejemplo:* "La cámara se desplaza lentamente hacia atrás, revelando un paisaje montañoso imponente."
+
+3. **Detalles técnicos y efectos visuales:**
+   - *Ejemplo:* "Se escucha un estruendo sordo y la pantalla se llena de humo negro."
+
+4. **Indicaciones para los actores:**
+   - *Ejemplo:* "Sara levanta la mano derecha lentamente mientras habla."
+
+5. **Ambiente sonoro y música:**
+   - *Ejemplo:* "Se oye música suave de fondo que crea un ambiente melancólico."
+
+En ambos casos, las acotaciones sirven para enriquecer la comprensión de la escena y guiar tanto a los actores como al equipo de producción en la realización de la obra teatral o cinematográfica. Son esenciales para transmitir la visión creativa del autor o del director al público de manera efectiva.
+
+9-Las escalas en dibujo técnico son relaciones matemáticas que se utilizan para representar objetos y estructuras a diferentes tamaños en un plano o dibujo. Esto permite mostrar detalles con precisión y claridad, manteniendo proporciones correctas. Las escalas se expresan de dos formas principales:
+
+1. **Escala Numérica:** Indica la relación entre las dimensiones reales del objeto y las dimensiones del dibujo. Por ejemplo, una escala 1:50 significa que 1 unidad de medida en el dibujo equivale a 50 unidades de medida en la realidad.
+
+2. **Escala Gráfica o de Barra:** Consiste en una línea dividida en segmentos proporcionales que representan las dimensiones reales del objeto. Permite medir directamente distancias en el dibujo y convertirlas a la escala real.
+
+### Ejemplo de Uso:
+
+Si deseas dibujar un edificio que tiene 20 metros de altura utilizando una escala 1:100, en el dibujo técnico representarías esa altura como 20 cm (20 metros divididos por 100). Esto garantiza que todos los elementos del dibujo, como ventanas, puertas y detalles arquitectónicos, se representen con la misma proporción respecto al tamaño real del edificio.
+
+Las escalas son fundamentales en el dibujo técnico porque aseguran que los planos y diagramas sean comprensibles y útiles para la construcción, ingeniería, arquitectura y otras disciplinas donde la precisión dimensional es crucial.
+
+10-La simbología eléctrica es un conjunto de símbolos gráficos estandarizados que se utilizan en los diagramas eléctricos para representar componentes eléctricos, conexiones y circuitos. Estos símbolos permiten a los ingenieros eléctricos, técnicos y diseñadores comunicar de manera clara y precisa la disposición y funcionamiento de sistemas eléctricos y electrónicos. Aquí tienes algunos ejemplos de símbolos eléctricos comunes:
+
+1. **Fuentes de energía:**
+   - **Batería:** Representada por dos líneas paralelas más largas y una más corta en el extremo, indicando el terminal negativo.
+   - **Pila:** Similar a la batería, pero con solo una línea corta en un extremo, indicando el terminal positivo.
+
+2. **Componentes pasivos:**
+   - **Resistencia:** Representada por un rectángulo zigzagueante.
+   - **Condensador:** Dos líneas paralelas separadas por una línea corta.
+
+3. **Componentes activos:**
+   - **Transistor:** Representado por tres líneas con una flecha que indica el tipo de transistor (NPN o PNP).
+   - **Diodo:** Representado por una línea con una punta de flecha indicando la dirección del flujo de corriente.
+
+4. **Circuitos y conexiones:**
+   - **Cableado:** Representado por líneas rectas conectadas entre sí.
+   - **Conexión a tierra:** Un triángulo que apunta hacia abajo conectado a la línea de tierra.
+
+5. **Dispositivos de control:**
+   - **Interruptor:** Representado por un símbolo de línea interrumpida con una línea recta que la cruza.
+   - **Relé:** Representado por un rectángulo con una línea en forma de zigzag.
+
+6. **Instrumentación y medición:**
+   - **Voltímetro:** Representado por un círculo con la letra "V".
+   - **Amperímetro:** Representado por un círculo con la letra "A".
+
+Estos son solo algunos ejemplos básicos. La simbología eléctrica puede variar ligeramente dependiendo de los estándares o normativas locales, pero en general, sigue patrones reconocibles que permiten una interpretación precisa y universal de los diagramas eléctricos.
