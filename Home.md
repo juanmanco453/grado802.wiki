@@ -263,3 +263,14 @@ Existen diferentes tipos de energia renovables. Partimos de la base que podemos 
 *ENERGIA EOLICA*
 Utilza la fuerza del viento para la generacion de la electricidad.
 Los molinos de viento se organizan en parques eolicos situados en lugares donde el viento es mucho mayor.....
+
+
+Lunes 22 de julio 2024
+
+*ENERGIA HIDOELECTRICA*
+
+La energia hidoelectrica es una de las energias renovables mas conocidad. Este tipo de energia se genera gracias a la fuerza del agua en curso, por lo que habictualmente las centrales hidorelectricas estan ubicadas al lado de rios 
+
+*BIOMASA*
+
+La energia biomasa es un tipo de energia alternativa que consiste en la combustion de residuos organicos de origen animal y vegeta,incluyendo todos los productos biodegradables como hacerrin,cortezas,o todo aquello que puedan incluirse dentro del contenedor de materia organica...
