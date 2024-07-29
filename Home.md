@@ -274,3 +274,26 @@ La energia hidoelectrica es una de las energias renovables mas conocidad. Este t
 *BIOMASA*
 
 La energia biomasa es un tipo de energia alternativa que consiste en la combustion de residuos organicos de origen animal y vegeta,incluyendo todos los productos biodegradables como hacerrin,cortezas,o todo aquello que puedan incluirse dentro del contenedor de materia organica...
+
+
+*lunes 29 de julio 2024*
+
+*BIOGAS*
+
+De forma similar a la biomasa,el bioga es una alternativa sostenible que se produce con las biodegradacion de materia orgánica atravez de microorganismo, en dispositivos específicos sin oxígeno, está degradación produce un gas combustible que se puede usar para producir energía eléctrica limpia.
+
+*ENERGIA MAREOMOTRIZ*
+La energia del mar o mareomotriz aprovecha la fuerzas de las mareas o de las olas respectivamente.se refiere a la producción de energía eléctrica gracias a la fuerza y movimientos del mar.
+
+ *ENERGÍA GEOTERMICA* 
+La energia geotermica es aquella que aprovecha las altas temperaturas de yacimientos bajo la superficieterrestre(normalmente volcánicos) para la generación de energía atravez del calor,pues suele encontrarse a 100 o 150 grados celsius
+
+*ENERGIA NO ALTERNATIVA  (no renovable)*
+
+Las energía nos renovables son una categoría de recursos energético que se caracterizan por su naturaleza finita y su agatamiento gradual como el tiempo.estas fuentes de energía se han formado a lo largo de millones de años a partir de procesos geológicos y biológicos, su extracción y quema genera energía almacenada el forma de combustibles fósiles.
+
+*VEHICULOS A GASOLINA O GASOLEO*
+
+Los automóviles,camiones y motocicletas que funcionan con motores de combustión interna que utilizan gasolina o gasolio como combustible.
+
+Estos combustibles derivan directamente del petroleo crudos y son responsables de la mobilidad en carreteras y autopistas en todO el mundo 
