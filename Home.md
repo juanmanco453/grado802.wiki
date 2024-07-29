@@ -296,4 +296,60 @@ Las energía nos renovables son una categoría de recursos energético que se ca
 
 Los automóviles,camiones y motocicletas que funcionan con motores de combustión interna que utilizan gasolina o gasolio como combustible.
 
-Estos combustibles derivan directamente del petroleo crudos y son responsables de la mobilidad en carreteras y autopistas en todO el mundo 
+Estos combustibles derivan directamente del petroleo crudos y son responsables de la mobilidad en carreteras y autopistas en todo el mundo 
+
+*Actividad*
+
+**que tipos de elementos funcionan con la energia no renovable al carbon**
+
+
+La energía no renovable basada en el carbón involucra varios elementos clave, principalmente:
+
+1. **Carbón**: La materia prima principal. Puede ser en diferentes formas como antracita, bituminoso, sub-bituminoso y lignito.
+
+2. **Agua**: Usada en plantas de energía para enfriar el vapor utilizado en las turbinas.
+
+3. **Metales**: Como acero y cobre, que se utilizan en la construcción y operación de plantas generadoras.
+
+4. **Contaminantes**: Elementos como el azufre y el nitrógeno en el carbón que se convierten en dióxido de azufre (SO₂) y óxidos de nitrógeno (NOx), contribuyendo a la contaminación y al cambio climático.
+
+Estos componentes y elementos juegan un papel crucial en el proceso de generación de energía a partir del carbón y en sus impactos ambientales.
+
+**que tipos de elementos funcionan con la energia no renovable al carbon**
+
+
+La energía no renovable basada en el petróleo involucra diversos elementos y componentes esenciales:
+
+1. **Petróleo Crudo**: La materia prima principal que se refina para obtener productos como gasolina, diésel, queroseno, y otros combustibles fósiles.
+
+2. **Metales**: Como acero y aleaciones metálicas, utilizados en la construcción de infraestructuras como refinerías, oleoductos y tanques de almacenamiento.
+
+3. **Catalizadores**: Materiales como el platino o el níquel, usados en el proceso de refinación del petróleo para mejorar la eficiencia y la calidad de los productos refinados.
+
+4. **Productos Químicos**: Adicionales a los combustibles, como plásticos y productos petroquímicos, que se derivan del petróleo.
+
+5. **Contaminantes**: Incluyen compuestos como el dióxido de carbono (CO₂) y otros gases de efecto invernadero, que resultan de la quema de productos derivados del petróleo y contribuyen al cambio climático.
+
+Estos elementos y componentes son fundamentales tanto en la extracción y refinación del petróleo como en su uso y efectos ambientales.
+
+
+**que tipos de elementos funcionan con la energia no renovables al gas natural**
+
+La energía no renovable basada en el gas natural implica varios elementos clave:
+
+1. **Gas Natural**: La materia prima principal, compuesta principalmente de metano (CH₄), pero también puede incluir etano, propano y butano.
+
+2. **Metales**: Como acero y cobre, utilizados en la construcción de infraestructuras como gasoductos, plantas de procesamiento y sistemas de almacenamiento.
+
+3. **Catalizadores**: Utilizados en plantas de procesamiento para purificar el gas natural y convertirlo en productos útiles, como en la reformación para la producción de hidrógeno.
+
+4. **Equipos de Combustión**: Como turbinas de gas y calderas, que convierten el gas natural en energía eléctrica o térmica.
+
+5. **Contaminantes**: Aunque el gas natural emite menos dióxido de carbono (CO₂) en comparación con el carbón y el petróleo, sigue produciendo CO₂ y otros gases como el dióxido de nitrógeno (NO₂) y el metano, que tiene un alto potencial de efecto invernadero.
+
+Estos elementos son esenciales tanto para la extracción y el procesamiento del gas natural como para su utilización en generación de energía y otros usos industriales.
+
+
+
+
+
