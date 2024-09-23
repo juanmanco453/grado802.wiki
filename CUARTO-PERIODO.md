@@ -46,3 +46,12 @@ https://images.app.goo.gl/mappaDhcWWkP89w47
 *CIRCUITO EN SERIE: Es la misma corriente que paso por todos los elementos conectados, estos facilit la detencuon de todos sus componentes. En un circuito en serie si falla un componente todo el circuito deja de funcionar. Los circuitos en serie se utilizan en bombinas, linternas, calentadores y otros articulos de uso cotidiano
 
 *CIRCUITO DE USO PARALELO:Un circuito en paralelo son dos o mas componentes que estan conectados uno al lado del otro y la corriente se divide en ellos. Este tipo de circuitos permite caminos separados con resistencias diferentes en cada componente que puede aislarse del resto. Si un componente falla en un circuito en paralelo no afecta el funcionamiento de los demas componentes del circuito 
+
+
+
+
+Consultar 
+
+Que es corriente
+Que es resistencia
+Que es voltaje
