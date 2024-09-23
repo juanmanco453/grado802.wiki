@@ -55,3 +55,21 @@ Consultar
 Que es corriente
 Que es resistencia
 Que es voltaje
+Ley de ohm
+
+Solucion
+
+1. Corriente: Es el flujo de carga eléctrica a través de un conductor, generalmente medida en amperios (A). Representa el movimiento de electrones en un circuito.
+
+
+2. Resistencia: Es la oposición que presenta un material al paso de la corriente eléctrica, medida en ohmios (Ω). Determina cuánto flujo de corriente se permitirá en un circuito.
+
+
+3. Voltaje: También conocido como diferencia de potencial, es la fuerza que impulsa a los electrones a moverse a través de un circuito. Se mide en voltios (V).
+
+
+4. Ley de Ohm: Establece que la corriente (I) que fluye a través de un conductor entre dos puntos es directamente proporcional al voltaje (V) e inversamente proporcional a la resistencia (R). Se expresa como .
+
+
+
+
