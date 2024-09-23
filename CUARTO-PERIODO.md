@@ -32,3 +32,17 @@
    - **Potencia (P)**: La tasa a la que se consume o se disipa energía en un circuito. Se mide en vatios (W). 
 
 Estas medidas se relacionan entre sí mediante la Ley de Ohm (V = I * R) y la fórmula de potencia (P = V * I).
+
+
+*23 DE SEPTIEMBRE*
+
+Circuito electrico: en electronica un circuito electrico se define como una trayectoria o camino completo y cerrado a travez del cual puede circular una corriente electrica, un circuito simple consta de una fuente de corriente, conductores y una carga. El termino circuito puede utilizarse en sentido general para referirse a cualquier camino fijo por el cual puede circular electricidad, datos o una señal 
+
+
+https://images.app.goo.gl/mappaDhcWWkP89w47
+
+*TIPOS DE CIRCUITOS*
+
+*CIRCUITO EN SERIE: Es la misma corriente que paso por todos los elementos conectados, estos facilit la detencuon de todos sus componentes. En un circuito en serie si falla un componente todo el circuito deja de funcionar. Los circuitos en serie se utilizan en bombinas, linternas, calentadores y otros articulos de uso cotidiano
+
+*CIRCUITO DE USO PARALELO:Un circuito en paralelo son dos o mas componentes que estan conectados uno al lado del otro y la corriente se divide en ellos. Este tipo de circuitos permite caminos separados con resistencias diferentes en cada componente que puede aislarse del resto. Si un componente falla en un circuito en paralelo no afecta el funcionamiento de los demas componentes del circuito 
